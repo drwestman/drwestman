@@ -1,6 +1,6 @@
 - 👋 Hi, I’m David Westman
-- 👀 I’m interested in Machine Learning and Video Games
-- 🌱 I’m currently learning Reinforcement Learning
+- 👀 I’m interested in LLMs and LLM Agents
+- 🌱 I’m currently learning about creating MCP servers
 - 📫 How to reach me davidwestman@icloud.com
 
 <!---
