@@ -1,6 +1,5 @@
 - 👋 Hi, I’m David Westman
 - 👀 I’m interested in LLMs and LLM Agents
-- 🌱 I’m currently learning about creating MCP servers
 - 📫 How to reach me davidwestman@icloud.com
 
 <!---
